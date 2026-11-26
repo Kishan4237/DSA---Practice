@@ -46,6 +46,7 @@
 | [0049-group-anagrams](https://github.com/Kishan4237/DSA---Practice/tree/master/0049-group-anagrams) |
 | [0165-compare-version-numbers](https://github.com/Kishan4237/DSA---Practice/tree/master/0165-compare-version-numbers) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Kishan4237/DSA---Practice/tree/master/0345-reverse-vowels-of-a-string) |
+| [0402-remove-k-digits](https://github.com/Kishan4237/DSA---Practice/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/Kishan4237/DSA---Practice/tree/master/0409-longest-palindrome) |
 | [0412-fizz-buzz](https://github.com/Kishan4237/DSA---Practice/tree/master/0412-fizz-buzz) |
 | [0537-complex-number-multiplication](https://github.com/Kishan4237/DSA---Practice/tree/master/0537-complex-number-multiplication) |
@@ -83,6 +84,7 @@
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/Kishan4237/DSA---Practice/tree/master/0045-jump-game-ii) |
+| [0402-remove-k-digits](https://github.com/Kishan4237/DSA---Practice/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/Kishan4237/DSA---Practice/tree/master/0409-longest-palindrome) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Kishan4237/DSA---Practice/tree/master/0646-maximum-length-of-pair-chain) |
 | [0781-rabbits-in-forest](https://github.com/Kishan4237/DSA---Practice/tree/master/0781-rabbits-in-forest) |
@@ -139,6 +141,7 @@
 ## Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/Kishan4237/DSA---Practice/tree/master/0402-remove-k-digits) |
 | [0856-score-of-parentheses](https://github.com/Kishan4237/DSA---Practice/tree/master/0856-score-of-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/Kishan4237/DSA---Practice/tree/master/1021-remove-outermost-parentheses) |
 | [2000-reverse-prefix-of-word](https://github.com/Kishan4237/DSA---Practice/tree/master/2000-reverse-prefix-of-word) |
@@ -240,4 +243,8 @@
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/Kishan4237/DSA---Practice/tree/master/0486-predict-the-winner) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0402-remove-k-digits](https://github.com/Kishan4237/DSA---Practice/tree/master/0402-remove-k-digits) |
 <!---LeetCode Topics End-->
