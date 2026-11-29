@@ -19,6 +19,7 @@
 | [0553-optimal-division](https://github.com/Kishan4237/DSA---Practice/tree/master/0553-optimal-division) |
 | [0598-range-addition-ii](https://github.com/Kishan4237/DSA---Practice/tree/master/0598-range-addition-ii) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Kishan4237/DSA---Practice/tree/master/0646-maximum-length-of-pair-chain) |
+| [0667-beautiful-arrangement-ii](https://github.com/Kishan4237/DSA---Practice/tree/master/0667-beautiful-arrangement-ii) |
 | [0781-rabbits-in-forest](https://github.com/Kishan4237/DSA---Practice/tree/master/0781-rabbits-in-forest) |
 | [0883-projection-area-of-3d-shapes](https://github.com/Kishan4237/DSA---Practice/tree/master/0883-projection-area-of-3d-shapes) |
 | [0888-fair-candy-swap](https://github.com/Kishan4237/DSA---Practice/tree/master/0888-fair-candy-swap) |
@@ -123,6 +124,7 @@
 | [0593-valid-square](https://github.com/Kishan4237/DSA---Practice/tree/master/0593-valid-square) |
 | [0598-range-addition-ii](https://github.com/Kishan4237/DSA---Practice/tree/master/0598-range-addition-ii) |
 | [0633-sum-of-square-numbers](https://github.com/Kishan4237/DSA---Practice/tree/master/0633-sum-of-square-numbers) |
+| [0667-beautiful-arrangement-ii](https://github.com/Kishan4237/DSA---Practice/tree/master/0667-beautiful-arrangement-ii) |
 | [0728-self-dividing-numbers](https://github.com/Kishan4237/DSA---Practice/tree/master/0728-self-dividing-numbers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Kishan4237/DSA---Practice/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0781-rabbits-in-forest](https://github.com/Kishan4237/DSA---Practice/tree/master/0781-rabbits-in-forest) |
