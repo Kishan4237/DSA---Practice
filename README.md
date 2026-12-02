@@ -35,6 +35,7 @@
 | ------- |
 | [0036-valid-sudoku](https://github.com/Kishan4237/DSA---Practice/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/Kishan4237/DSA---Practice/tree/master/0049-group-anagrams) |
+| [0355-design-twitter](https://github.com/Kishan4237/DSA---Practice/tree/master/0355-design-twitter) |
 | [0398-random-pick-index](https://github.com/Kishan4237/DSA---Practice/tree/master/0398-random-pick-index) |
 | [0409-longest-palindrome](https://github.com/Kishan4237/DSA---Practice/tree/master/0409-longest-palindrome) |
 | [0525-contiguous-array](https://github.com/Kishan4237/DSA---Practice/tree/master/0525-contiguous-array) |
@@ -176,6 +177,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0355-design-twitter](https://github.com/Kishan4237/DSA---Practice/tree/master/0355-design-twitter) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Kishan4237/DSA---Practice/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Recursion
 |  |
@@ -252,4 +254,12 @@
 |  |
 | ------- |
 | [0402-remove-k-digits](https://github.com/Kishan4237/DSA---Practice/tree/master/0402-remove-k-digits) |
+## Linked List
+|  |
+| ------- |
+| [0355-design-twitter](https://github.com/Kishan4237/DSA---Practice/tree/master/0355-design-twitter) |
+## Design
+|  |
+| ------- |
+| [0355-design-twitter](https://github.com/Kishan4237/DSA---Practice/tree/master/0355-design-twitter) |
 <!---LeetCode Topics End-->
