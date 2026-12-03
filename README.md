@@ -7,6 +7,7 @@
 | [0036-valid-sudoku](https://github.com/Kishan4237/DSA---Practice/tree/master/0036-valid-sudoku) |
 | [0045-jump-game-ii](https://github.com/Kishan4237/DSA---Practice/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/Kishan4237/DSA---Practice/tree/master/0049-group-anagrams) |
+| [0057-insert-interval](https://github.com/Kishan4237/DSA---Practice/tree/master/0057-insert-interval) |
 | [0088-merge-sorted-array](https://github.com/Kishan4237/DSA---Practice/tree/master/0088-merge-sorted-array) |
 | [0313-super-ugly-number](https://github.com/Kishan4237/DSA---Practice/tree/master/0313-super-ugly-number) |
 | [0396-rotate-function](https://github.com/Kishan4237/DSA---Practice/tree/master/0396-rotate-function) |
