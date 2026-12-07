@@ -61,6 +61,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/Kishan4237/DSA---Practice/tree/master/1021-remove-outermost-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Kishan4237/DSA---Practice/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2000-reverse-prefix-of-word](https://github.com/Kishan4237/DSA---Practice/tree/master/2000-reverse-prefix-of-word) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kishan4237/DSA---Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/Kishan4237/DSA---Practice/tree/master/2697-lexicographically-smallest-palindrome) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Kishan4237/DSA---Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Dynamic Programming
@@ -75,6 +76,7 @@
 | [0646-maximum-length-of-pair-chain](https://github.com/Kishan4237/DSA---Practice/tree/master/0646-maximum-length-of-pair-chain) |
 | [0837-new-21-game](https://github.com/Kishan4237/DSA---Practice/tree/master/0837-new-21-game) |
 | [1025-divisor-game](https://github.com/Kishan4237/DSA---Practice/tree/master/1025-divisor-game) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kishan4237/DSA---Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -95,6 +97,7 @@
 | [0409-longest-palindrome](https://github.com/Kishan4237/DSA---Practice/tree/master/0409-longest-palindrome) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Kishan4237/DSA---Practice/tree/master/0646-maximum-length-of-pair-chain) |
 | [0781-rabbits-in-forest](https://github.com/Kishan4237/DSA---Practice/tree/master/0781-rabbits-in-forest) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kishan4237/DSA---Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Kishan4237/DSA---Practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/Kishan4237/DSA---Practice/tree/master/2697-lexicographically-smallest-palindrome) |
 ## Two Pointers
