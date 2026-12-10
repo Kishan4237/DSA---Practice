@@ -279,4 +279,20 @@
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/Kishan4237/DSA---Practice/tree/master/0047-permutations-ii) |
+## Tree
+|  |
+| ------- |
+| [0112-path-sum](https://github.com/Kishan4237/DSA---Practice/tree/master/0112-path-sum) |
+## Depth-First Search
+|  |
+| ------- |
+| [0112-path-sum](https://github.com/Kishan4237/DSA---Practice/tree/master/0112-path-sum) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0112-path-sum](https://github.com/Kishan4237/DSA---Practice/tree/master/0112-path-sum) |
+## Binary Tree
+|  |
+| ------- |
+| [0112-path-sum](https://github.com/Kishan4237/DSA---Practice/tree/master/0112-path-sum) |
 <!---LeetCode Topics End-->
