@@ -51,6 +51,7 @@
 | ------- |
 | [0043-multiply-strings](https://github.com/Kishan4237/DSA---Practice/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/Kishan4237/DSA---Practice/tree/master/0049-group-anagrams) |
+| [0091-decode-ways](https://github.com/Kishan4237/DSA---Practice/tree/master/0091-decode-ways) |
 | [0165-compare-version-numbers](https://github.com/Kishan4237/DSA---Practice/tree/master/0165-compare-version-numbers) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Kishan4237/DSA---Practice/tree/master/0345-reverse-vowels-of-a-string) |
 | [0402-remove-k-digits](https://github.com/Kishan4237/DSA---Practice/tree/master/0402-remove-k-digits) |
@@ -70,6 +71,7 @@
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/Kishan4237/DSA---Practice/tree/master/0045-jump-game-ii) |
+| [0091-decode-ways](https://github.com/Kishan4237/DSA---Practice/tree/master/0091-decode-ways) |
 | [0313-super-ugly-number](https://github.com/Kishan4237/DSA---Practice/tree/master/0313-super-ugly-number) |
 | [0338-counting-bits](https://github.com/Kishan4237/DSA---Practice/tree/master/0338-counting-bits) |
 | [0396-rotate-function](https://github.com/Kishan4237/DSA---Practice/tree/master/0396-rotate-function) |
