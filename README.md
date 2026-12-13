@@ -71,6 +71,7 @@
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/Kishan4237/DSA---Practice/tree/master/0045-jump-game-ii) |
+| [0062-unique-paths](https://github.com/Kishan4237/DSA---Practice/tree/master/0062-unique-paths) |
 | [0091-decode-ways](https://github.com/Kishan4237/DSA---Practice/tree/master/0091-decode-ways) |
 | [0313-super-ugly-number](https://github.com/Kishan4237/DSA---Practice/tree/master/0313-super-ugly-number) |
 | [0338-counting-bits](https://github.com/Kishan4237/DSA---Practice/tree/master/0338-counting-bits) |
@@ -120,6 +121,7 @@
 | ------- |
 | [0029-divide-two-integers](https://github.com/Kishan4237/DSA---Practice/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/Kishan4237/DSA---Practice/tree/master/0043-multiply-strings) |
+| [0062-unique-paths](https://github.com/Kishan4237/DSA---Practice/tree/master/0062-unique-paths) |
 | [0313-super-ugly-number](https://github.com/Kishan4237/DSA---Practice/tree/master/0313-super-ugly-number) |
 | [0390-elimination-game](https://github.com/Kishan4237/DSA---Practice/tree/master/0390-elimination-game) |
 | [0396-rotate-function](https://github.com/Kishan4237/DSA---Practice/tree/master/0396-rotate-function) |
@@ -297,4 +299,8 @@
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/Kishan4237/DSA---Practice/tree/master/0112-path-sum) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Kishan4237/DSA---Practice/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
