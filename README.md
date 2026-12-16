@@ -289,11 +289,13 @@
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Kishan4237/DSA---Practice/tree/master/0098-validate-binary-search-tree) |
+| [0099-recover-binary-search-tree](https://github.com/Kishan4237/DSA---Practice/tree/master/0099-recover-binary-search-tree) |
 | [0112-path-sum](https://github.com/Kishan4237/DSA---Practice/tree/master/0112-path-sum) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Kishan4237/DSA---Practice/tree/master/0098-validate-binary-search-tree) |
+| [0099-recover-binary-search-tree](https://github.com/Kishan4237/DSA---Practice/tree/master/0099-recover-binary-search-tree) |
 | [0112-path-sum](https://github.com/Kishan4237/DSA---Practice/tree/master/0112-path-sum) |
 ## Breadth-First Search
 |  |
@@ -303,6 +305,7 @@
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Kishan4237/DSA---Practice/tree/master/0098-validate-binary-search-tree) |
+| [0099-recover-binary-search-tree](https://github.com/Kishan4237/DSA---Practice/tree/master/0099-recover-binary-search-tree) |
 | [0112-path-sum](https://github.com/Kishan4237/DSA---Practice/tree/master/0112-path-sum) |
 ## Combinatorics
 |  |
@@ -312,4 +315,5 @@
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Kishan4237/DSA---Practice/tree/master/0098-validate-binary-search-tree) |
+| [0099-recover-binary-search-tree](https://github.com/Kishan4237/DSA---Practice/tree/master/0099-recover-binary-search-tree) |
 <!---LeetCode Topics End-->
