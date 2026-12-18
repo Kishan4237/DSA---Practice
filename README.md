@@ -33,6 +33,7 @@
 | [2256-minimum-average-difference](https://github.com/Kishan4237/DSA---Practice/tree/master/2256-minimum-average-difference) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Kishan4237/DSA---Practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Kishan4237/DSA---Practice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Kishan4237/DSA---Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Hash Table
 |  |
 | ------- |
@@ -84,6 +85,7 @@
 | [0837-new-21-game](https://github.com/Kishan4237/DSA---Practice/tree/master/0837-new-21-game) |
 | [1025-divisor-game](https://github.com/Kishan4237/DSA---Practice/tree/master/1025-divisor-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kishan4237/DSA---Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Kishan4237/DSA---Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -97,6 +99,7 @@
 | [0525-contiguous-array](https://github.com/Kishan4237/DSA---Practice/tree/master/0525-contiguous-array) |
 | [0528-random-pick-with-weight](https://github.com/Kishan4237/DSA---Practice/tree/master/0528-random-pick-with-weight) |
 | [2256-minimum-average-difference](https://github.com/Kishan4237/DSA---Practice/tree/master/2256-minimum-average-difference) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Kishan4237/DSA---Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Greedy
 |  |
 | ------- |
@@ -316,4 +319,8 @@
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Kishan4237/DSA---Practice/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/Kishan4237/DSA---Practice/tree/master/0099-recover-binary-search-tree) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Kishan4237/DSA---Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
