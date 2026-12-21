@@ -68,6 +68,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Kishan4237/DSA---Practice/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Kishan4237/DSA---Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/Kishan4237/DSA---Practice/tree/master/2000-reverse-prefix-of-word) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Kishan4237/DSA---Practice/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kishan4237/DSA---Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/Kishan4237/DSA---Practice/tree/master/2697-lexicographically-smallest-palindrome) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Kishan4237/DSA---Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -86,6 +87,7 @@
 | [0646-maximum-length-of-pair-chain](https://github.com/Kishan4237/DSA---Practice/tree/master/0646-maximum-length-of-pair-chain) |
 | [0837-new-21-game](https://github.com/Kishan4237/DSA---Practice/tree/master/0837-new-21-game) |
 | [1025-divisor-game](https://github.com/Kishan4237/DSA---Practice/tree/master/1025-divisor-game) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Kishan4237/DSA---Practice/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kishan4237/DSA---Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Kishan4237/DSA---Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Bit Manipulation
