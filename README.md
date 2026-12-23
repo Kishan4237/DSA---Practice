@@ -174,6 +174,7 @@
 ## Stack
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Kishan4237/DSA---Practice/tree/master/0094-binary-tree-inorder-traversal) |
 | [0402-remove-k-digits](https://github.com/Kishan4237/DSA---Practice/tree/master/0402-remove-k-digits) |
 | [0856-score-of-parentheses](https://github.com/Kishan4237/DSA---Practice/tree/master/0856-score-of-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/Kishan4237/DSA---Practice/tree/master/1021-remove-outermost-parentheses) |
@@ -300,12 +301,14 @@
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Kishan4237/DSA---Practice/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/Kishan4237/DSA---Practice/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/Kishan4237/DSA---Practice/tree/master/0099-recover-binary-search-tree) |
 | [0112-path-sum](https://github.com/Kishan4237/DSA---Practice/tree/master/0112-path-sum) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Kishan4237/DSA---Practice/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/Kishan4237/DSA---Practice/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/Kishan4237/DSA---Practice/tree/master/0099-recover-binary-search-tree) |
 | [0112-path-sum](https://github.com/Kishan4237/DSA---Practice/tree/master/0112-path-sum) |
@@ -316,6 +319,7 @@
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Kishan4237/DSA---Practice/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/Kishan4237/DSA---Practice/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/Kishan4237/DSA---Practice/tree/master/0099-recover-binary-search-tree) |
 | [0112-path-sum](https://github.com/Kishan4237/DSA---Practice/tree/master/0112-path-sum) |
