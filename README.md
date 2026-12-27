@@ -74,6 +74,7 @@
 | [2697-lexicographically-smallest-palindrome](https://github.com/Kishan4237/DSA---Practice/tree/master/2697-lexicographically-smallest-palindrome) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Kishan4237/DSA---Practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Kishan4237/DSA---Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/Kishan4237/DSA---Practice/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -164,6 +165,7 @@
 | [0908-smallest-range-i](https://github.com/Kishan4237/DSA---Practice/tree/master/0908-smallest-range-i) |
 | [1025-divisor-game](https://github.com/Kishan4237/DSA---Practice/tree/master/1025-divisor-game) |
 | [1837-sum-of-digits-in-base-k](https://github.com/Kishan4237/DSA---Practice/tree/master/1837-sum-of-digits-in-base-k) |
+| [3894-traffic-signal-color](https://github.com/Kishan4237/DSA---Practice/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -171,6 +173,7 @@
 | [0412-fizz-buzz](https://github.com/Kishan4237/DSA---Practice/tree/master/0412-fizz-buzz) |
 | [0537-complex-number-multiplication](https://github.com/Kishan4237/DSA---Practice/tree/master/0537-complex-number-multiplication) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Kishan4237/DSA---Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/Kishan4237/DSA---Practice/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
