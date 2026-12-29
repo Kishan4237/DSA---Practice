@@ -124,6 +124,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0061-rotate-list](https://github.com/Kishan4237/DSA---Practice/tree/master/0061-rotate-list) |
 | [0088-merge-sorted-array](https://github.com/Kishan4237/DSA---Practice/tree/master/0088-merge-sorted-array) |
 | [0165-compare-version-numbers](https://github.com/Kishan4237/DSA---Practice/tree/master/0165-compare-version-numbers) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Kishan4237/DSA---Practice/tree/master/0345-reverse-vowels-of-a-string) |
@@ -294,6 +295,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0061-rotate-list](https://github.com/Kishan4237/DSA---Practice/tree/master/0061-rotate-list) |
 | [0355-design-twitter](https://github.com/Kishan4237/DSA---Practice/tree/master/0355-design-twitter) |
 ## Design
 |  |
