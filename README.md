@@ -220,6 +220,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/Kishan4237/DSA---Practice/tree/master/0024-swap-nodes-in-pairs) |
 | [0390-elimination-game](https://github.com/Kishan4237/DSA---Practice/tree/master/0390-elimination-game) |
 | [0486-predict-the-winner](https://github.com/Kishan4237/DSA---Practice/tree/master/0486-predict-the-winner) |
 ## Reservoir Sampling
@@ -295,6 +296,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/Kishan4237/DSA---Practice/tree/master/0024-swap-nodes-in-pairs) |
 | [0061-rotate-list](https://github.com/Kishan4237/DSA---Practice/tree/master/0061-rotate-list) |
 | [0355-design-twitter](https://github.com/Kishan4237/DSA---Practice/tree/master/0355-design-twitter) |
 ## Design
